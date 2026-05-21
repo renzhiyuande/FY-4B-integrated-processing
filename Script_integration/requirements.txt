@@ -1,0 +1,25 @@
+# FY-4B 卫星数据处理集成工具依赖包
+
+# Core scientific computing libraries
+numpy==1.24.4   # 版本: 1.24.4（2.0版本与gdal不兼容）
+scipy==1.11.4   # 版本: 1.11.4（科学计算库，用于插值等功能）
+
+# Geospatial data processing
+gdal==3.4.3      # 版本: 3.4.3（地理空间数据处理核心库，需要与numpy 1.24.4兼容）
+rasterio==1.3.9  # 版本: 1.3.9（栅格数据处理库，依赖gdal）
+
+# Data format support
+h5py==3.10.0     # 版本: 3.10.0（HDF5文件读写库，处理FY-4B L1级数据）
+netCDF4==1.6.5   # 版本: 1.6.5（NetCDF文件读写库，处理FY-4B产品数据）
+
+# Visualization (optional, for potential plotting features)
+matplotlib==3.8.2  # 版本: 3.8.2（可视化库，可选依赖）
+
+# Development and packaging tools (optional)
+pyinstaller==6.3.0   # 版本: 6.3.0（打包工具，仅开发时需要）
+
+# Additional dependencies that might be needed
+# Uncomment if required:
+# pandas==2.1.4     # 版本: 2.1.4（数据分析库，可选）
+# xarray==2023.12.0 # 版本: 2023.12.0（多维数组处理库，可选）
+# pillow==10.1.0    # 版本: 10.1.0（图像处理库，可选）
